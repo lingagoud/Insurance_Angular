@@ -6,7 +6,7 @@ import { Observable } from 'rxjs';
   providedIn: 'root'
 })
 export class CustomerVehiclePolicyService {
-  url='http://localhost:27523/api/Customer/'
+  url='http://localhost:5000/api/Customer/'
   httpOptions={headers:new HttpHeaders({'Content-type':'application/json'})}
     constructor(private httpclient:HttpClient) { }
   getDetails(email:string):Observable<any>{

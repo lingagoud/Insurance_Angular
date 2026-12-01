@@ -16,7 +16,7 @@ import { AdminComponent } from './admin/admin.component';
 import { HttpClientModule } from '@angular/common/http';
 import { VehicleDetailsComponent } from './vehicle-details/vehicle-details.component';
 import { PlansComponent } from './plans/plans.component';
-import { RecaptchaModule } from 'ng-recaptcha';
+//import { RecaptchaModule } from 'ng-recaptcha';
 import { ForgetPasswordComponent } from './forget-password/forget-password.component';
 import { ResetPasswordComponent } from './reset-password/reset-password.component';
 import { PolicyComponent } from './policy/policy.component';
@@ -56,7 +56,7 @@ import { UserDetailsComponent } from './user-details/user-details.component';
     AppRoutingModule,
     FormsModule,
     HttpClientModule,
-    RecaptchaModule
+    //RecaptchaModule
   ],
   providers: [],
   bootstrap: [AppComponent]

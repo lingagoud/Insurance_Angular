@@ -5,6 +5,7 @@ import { PlanService } from '../plan.service';
 import { Iplan } from '../iplan';
 
 @Component({
+  standalone: false,
   selector: 'app-renewpolicy',
   templateUrl: './renewpolicy.component.html',
   styleUrls: ['./renewpolicy.component.css']

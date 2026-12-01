@@ -6,6 +6,7 @@ import { Iplan } from '../iplan';
 
 
 @Component({
+  standalone: false,
   selector: 'app-renewplans',
   templateUrl: './renewplans.component.html',
   styleUrls: ['./renewplans.component.css']

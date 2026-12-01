@@ -8,9 +8,9 @@ import { Iplan } from './iplan';
 })
 export class PlanService {
 
-  url:string="http://localhost:27523/api/Buy/"
-  urlrenew:string="http://localhost:27523/api/Renew/"
-  urlcalc:string="http://localhost:27523/api/CalcPremium/"
+  url:string="http://localhost:5000/api/Buy/"
+  urlrenew:string="http://localhost:5000/api/Renew/"
+  urlcalc:string="http://localhost:5000/api/CalcPremium/"
   httpOptions={headers:new HttpHeaders({'Content-type':'application/json'})}
   constructor(private httpClient:HttpClient) { }
 

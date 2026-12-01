@@ -6,6 +6,7 @@ import { CustomerVehiclePolicyService } from '../customer-vehicle-policy.service
 
 
 @Component({
+  standalone: false,
   selector: 'app-user',
   templateUrl: './user.component.html',
   styleUrls: ['./user.component.css']

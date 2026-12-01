@@ -5,6 +5,7 @@ import { PlanService } from '../plan.service';
 import { Iplan } from '../iplan';
 
 @Component({
+  standalone: false,
   selector: 'app-policy',
   templateUrl: './policy.component.html',
   styleUrls: ['./policy.component.css']

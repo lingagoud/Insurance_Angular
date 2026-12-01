@@ -2,6 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
 import { ValidateService } from '../validate.service';
 @Component({
+  standalone: false,
   selector: 'app-irenew',
   templateUrl: './irenew.component.html',
   styleUrls: ['./irenew.component.css']

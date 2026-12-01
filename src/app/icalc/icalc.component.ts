@@ -3,6 +3,7 @@ import { Router } from '@angular/router';
 import { ActivatedRoute } from '@angular/router';
 import { Iplan } from '../iplan';
 @Component({
+  standalone: false,
   selector: 'app-icalc',
   templateUrl: './icalc.component.html',
   styleUrls: ['./icalc.component.css']

@@ -12,7 +12,7 @@ import { IclaimPolicy } from './iclaim-policy';
 })
 export class ClaimPolicyService {
 
-  url='http://localhost:27523/api/Customer/'
+  url='http://localhost:5000/api/Customer/'
   httpOptions={headers:new HttpHeaders({'Content-type':'application/json'})}
   constructor(private httpclient:HttpClient) {
 

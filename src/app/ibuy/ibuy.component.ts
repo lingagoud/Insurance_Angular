@@ -4,6 +4,7 @@ import { Customer } from '../customer';
 import { CustomerService } from '../customer.service';
 
 @Component({
+  standalone: false,
   selector: 'app-ibuy',
   templateUrl: './ibuy.component.html',
   styleUrls: ['./ibuy.component.css']

@@ -5,6 +5,7 @@ import { Ivehicle } from '../ivehicle';
 import { VehicleService } from '../vehicle.service';
 
 @Component({
+  standalone: false,
   selector: 'app-vehicle-details',
   templateUrl: './vehicle-details.component.html',
   styleUrls: ['./vehicle-details.component.css']

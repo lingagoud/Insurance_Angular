@@ -9,7 +9,7 @@ import { catchError,throwError } from 'rxjs';
   providedIn: 'root'
 })
 export class VehicleService {
-  url:string="http://localhost:27523/api/Buy/"
+  url:string="http://localhost:5000/api/Buy/"
   
   httpOptions={headers:new HttpHeaders({'Content-type':'application/json'})}
   constructor(private httpClient:HttpClient) { }

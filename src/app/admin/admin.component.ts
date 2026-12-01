@@ -4,6 +4,7 @@ import { ClaimPolicyService } from '../claim-policy.service';
 import { ClaimService } from '../claim.service';
 import { Router } from '@angular/router';
 @Component({
+  standalone: false,
   selector: 'app-admin',
   templateUrl: './admin.component.html',
   styleUrls: ['./admin.component.css']

@@ -10,7 +10,7 @@ import {HttpClient} from '@angular/common/http';
 })
 export class ValidateService {
 
-  url:string="http://localhost:27523/api/Customer/Validate/"
+  url:string="http://localhost:5000/api/Customer/Validate/"
   httpOptions={headers:new HttpHeaders({'Content-type':'application/json'})}
 
   constructor(private httpclient:HttpClient) { }

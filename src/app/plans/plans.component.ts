@@ -5,6 +5,7 @@ import { PlanService } from '../plan.service';
 import { Iplan } from '../iplan';
 
 @Component({
+  standalone: false,
   selector: 'app-plans',
   templateUrl: './plans.component.html',
   styleUrls: ['./plans.component.css']

@@ -4,6 +4,7 @@ import { Router } from '@angular/router';
 import { ActivatedRoute } from '@angular/router';
 import { PlanService } from '../plan.service';
 @Component({
+  standalone: false,
   selector: 'app-icalc-show',
   templateUrl: './icalc-show.component.html',
   styleUrls: ['./icalc-show.component.css']

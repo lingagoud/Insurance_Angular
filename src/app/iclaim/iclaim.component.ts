@@ -5,6 +5,7 @@ import { Router } from '@angular/router';
 import { ActivatedRoute } from '@angular/router';
 import { DatePipe } from '@angular/common';
 @Component({
+  standalone: false,
   selector: 'app-iclaim',
   templateUrl: './iclaim.component.html',
   styleUrls: ['./iclaim.component.css'],
