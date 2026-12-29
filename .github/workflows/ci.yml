@@ -1,0 +1,21 @@
+name: CI
+
+
+on:
+  push: 
+    branches: [master]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v6
+      with:
+        node-version: '24'
+      - run: npm ci
+      - run: npm run build -- --configuration production
+      - uses:  actions/upload-artifact@v6
+        with:
+          name: angular
+          path: dist/insurance

@@ -3,12 +3,13 @@ import { Injectable } from '@angular/core';
 import { catchError, Observable, throwError } from 'rxjs';
 import { Claim } from './claim';
 import { IclaimPolicy } from './iclaim-policy';
+import { environment } from '../environments/environment';
 
 @Injectable({
   providedIn: 'root'
 })
 export class ClaimService {
-  url='http://localhost:5000/api/Claim/'
+  url=environment.apiUrl+'/api/Claim/'
   httpOptions={headers:new HttpHeaders({'Content-type':'application/json'})}
     constructor(private httpclient:HttpClient) { }
 

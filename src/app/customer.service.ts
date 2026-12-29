@@ -2,12 +2,13 @@ import { HttpClient, HttpErrorResponse, HttpHeaders } from '@angular/common/http
 import { Injectable } from '@angular/core';
 import { catchError, Observable, throwError } from 'rxjs';
 import { Customer } from './customer';
+import { environment } from '../environments/environment';
 
 @Injectable({
   providedIn: 'root'
 })
 export class CustomerService {
-  url='http://localhost:5000/api/Customer/'
+  url=environment.apiUrl+'/api/Customer/'
   httpOptions={headers:new HttpHeaders({'Content-type':'application/json'})}
     constructor(private httpclient:HttpClient) { }
 

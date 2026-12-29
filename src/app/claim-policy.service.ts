@@ -6,13 +6,14 @@ import { HttpClient } from '@angular/common/http';
 import { HttpErrorResponse } from '@angular/common/http';
 import { HttpHeaders } from '@angular/common/http';
 import { IclaimPolicy } from './iclaim-policy';
+import { environment } from '../environments/environment';
 
 @Injectable({
   providedIn: 'root'
 })
 export class ClaimPolicyService {
 
-  url='http://localhost:5000/api/Customer/'
+  url=environment.apiUrl+'/api/Customer/'
   httpOptions={headers:new HttpHeaders({'Content-type':'application/json'})}
   constructor(private httpclient:HttpClient) {
 

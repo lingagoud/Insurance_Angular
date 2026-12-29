@@ -2,15 +2,16 @@ import { HttpClient, HttpErrorResponse, HttpHeaders } from '@angular/common/http
 import { Injectable } from '@angular/core';
 import { catchError, Observable, throwError } from 'rxjs';
 import { Iplan } from './iplan';
+import { environment } from '../environments/environment';
 
 @Injectable({
   providedIn: 'root'
 })
 export class PlanService {
 
-  url:string="http://localhost:5000/api/Buy/"
-  urlrenew:string="http://localhost:5000/api/Renew/"
-  urlcalc:string="http://localhost:5000/api/CalcPremium/"
+  url:string=environment.apiUrl+'/api/Buy/'
+  urlrenew:string=environment.apiUrl+'/api/Renew/'
+  urlcalc:string=environment.apiUrl+'/api/CalcPremium/'
   httpOptions={headers:new HttpHeaders({'Content-type':'application/json'})}
   constructor(private httpClient:HttpClient) { }
 

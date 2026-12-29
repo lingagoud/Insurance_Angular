@@ -4,12 +4,13 @@ import { Policy } from './policy';
 import { HttpHeaders } from '@angular/common/http';
 import { HttpErrorResponse } from '@angular/common/http';
 import {HttpClient} from '@angular/common/http';
+import { environment } from '../environments/environment';
 
 @Injectable({
   providedIn: 'root'
 })
 export class PolicyService {
-  url='http://localhost:5000/api/Policy/'
+  url=environment.apiUrl+'/api/Policy/'
   httpOptions={headers:new HttpHeaders({'Content-type':'application/json'})}
     constructor(private httpclient:HttpClient) { }
     getPolicies():Observable<Policy>{

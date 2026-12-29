@@ -5,11 +5,12 @@ import { HttpHeaders } from '@angular/common/http';
 import { Ivehicle } from './ivehicle';
 import { Observable } from 'rxjs';
 import { catchError,throwError } from 'rxjs';
+import { environment } from '../environments/environment';
 @Injectable({
   providedIn: 'root'
 })
 export class VehicleService {
-  url:string="http://localhost:5000/api/Buy/"
+  url:string=environment.apiUrl+'/api/Buy/'
   
   httpOptions={headers:new HttpHeaders({'Content-type':'application/json'})}
   constructor(private httpClient:HttpClient) { }

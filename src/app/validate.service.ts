@@ -4,13 +4,14 @@ import { Observable,catchError,throwError } from 'rxjs';
 import { HttpHeaders } from '@angular/common/http';
 import { HttpErrorResponse } from '@angular/common/http';
 import {HttpClient} from '@angular/common/http';
+import { environment } from '../environments/environment';
 
 @Injectable({
   providedIn: 'root'
 })
 export class ValidateService {
 
-  url:string="http://localhost:5000/api/Customer/Validate/"
+  url:string=environment.apiUrl+'/api/Customer/Validate/'
   httpOptions={headers:new HttpHeaders({'Content-type':'application/json'})}
 
   constructor(private httpclient:HttpClient) { }
