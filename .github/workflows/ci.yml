@@ -19,3 +19,18 @@ jobs:
         with:
           name: angular
           path: dist/insurance
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    steps: 
+      - uses: actions/download-artifact@v7
+        with: 
+          name: angular
+          path: site
+      - uses: Azure/static-web-apps-deploy@v1
+        with: 
+          azure_static_web_apps_api_token: ${{secrets.AZURE_STATIC_WEB_APPS_API_TOKEN}}
+          action: upload
+          app_location: site
+          skip_app_build: true
+          skip_api_build: true
